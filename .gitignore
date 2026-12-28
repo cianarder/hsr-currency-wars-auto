@@ -1,0 +1,37 @@
+# === Secrets & Local User State (NEVER commit API keys!) ===
+config/gui_state.json
+config/ai_learned_rules.json
+.env
+.env.*
+
+# === Runtime Logs, Captures & AI Incident Bundles ===
+logs/
+captures/
+data/ai_incidents/
+
+# === Auto-learned Game Portrait Crops (re-learned locally at runtime) ===
+data/portraits/*.png
+data/portraits/*.jpg
+data/portraits/index.json
+
+# === Python / Virtualenv / Test Caches ===
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# === OS / Editor Junk ===
+.DS_Store
+Thumbs.db
+*.tmp
+*.bak
+.vscode/
+.idea/

@@ -1,0 +1,314 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "tutorial_halo_spotlight",
+      "source": "builtin",
+      "priority": 120,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "重选主角光环",
+        "提示："
+      ],
+      "exclude_any": [
+        "投资环境",
+        "投资策略"
+      ],
+      "action": "click",
+      "key": null,
+      "x": 0.072,
+      "y": 0.155,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "教学提示遮罩：点击左上角高亮框解除遮罩",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "halo_encounter_detail",
+      "source": "builtin",
+      "priority": 115,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "主角光环与奇遇详情",
+        "奇遇详情"
+      ],
+      "exclude_any": [],
+      "action": "press_key",
+      "key": "ESC",
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "主角光环与奇遇详情：按 ESC 关闭详情页返回备战",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "strategy_guide_overlay",
+      "source": "builtin",
+      "priority": 110,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "攻略详情",
+        "热门攻略",
+        "前往攻略广场",
+        "应用攻略",
+        "复制攻略码"
+      ],
+      "exclude_any": [],
+      "action": "press_key",
+      "key": "ESC",
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "误触攻略详情页：按 ESC 关闭返回备战",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "trailblazer_shop_overlay",
+      "source": "builtin",
+      "priority": 105,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "开拓商店",
+        "开拓银轨商店",
+        "剩余开拓力"
+      ],
+      "exclude_any": [],
+      "action": "click_text",
+      "key": "ESC",
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": "返回",
+      "reason": "按 ESC 关闭开拓商店",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "shop_hero_preview",
+      "source": "builtin",
+      "priority": 100,
+      "enabled": true,
+      "match_all": [
+        "角色详情",
+        "购买"
+      ],
+      "match_any": [],
+      "exclude_any": [
+        "刷新",
+        "备战阶段",
+        "购买经验"
+      ],
+      "action": "press_key",
+      "key": "ESC",
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "商店角色预览弹窗：按 ESC 安全返回",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "info_or_exit_modal",
+      "source": "builtin",
+      "priority": 95,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "位面详情",
+        "敌方信息",
+        "是否中断挑战",
+        "放弃并结算"
+      ],
+      "exclude_any": [],
+      "action": "press_key",
+      "key": "ESC",
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "信息/退出弹窗：按 ESC 安全返回",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "rank_promotion_popup",
+      "source": "builtin",
+      "priority": 85,
+      "enabled": true,
+      "match_all": [],
+      "match_any": [
+        "职级提升",
+        "晋升成功",
+        "段位晋升",
+        "新职级解锁",
+        "晋升奖励",
+        "领取晋升奖励",
+        "恭喜晋升"
+      ],
+      "exclude_any": [
+        "投资环境",
+        "投资策略",
+        "对局结算",
+        "再次挑战",
+        "退出博弈"
+      ],
+      "action": "click_blank",
+      "key": null,
+      "x": null,
+      "y": null,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "职级晋升弹窗：点击空白继续",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:10:00"
+    },
+    {
+      "id": "ai_20261228_174021_8",
+      "source": "ai_learned",
+      "priority": 70,
+      "enabled": true,
+      "match_all": [
+        "挑战成功",
+        "点击空白加速",
+        "挑战进度"
+      ],
+      "match_any": [],
+      "exclude_any": [
+        "备战阶段",
+        "购买经验",
+        "商店",
+        "自动战斗",
+        "总伤害",
+        "对局结算"
+      ],
+      "action": "click",
+      "key": null,
+      "x": 0.501,
+      "y": 0.833,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "挑战成功结算动画，点击空白处加速推进",
+      "hit_count": 3,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:40:21"
+    },
+    {
+      "id": "ai_20261228_174501_9",
+      "source": "ai_learned",
+      "priority": 70,
+      "enabled": true,
+      "match_all": [
+        "挑战成功",
+        "对局评价",
+        "职级晋升"
+      ],
+      "match_any": [],
+      "exclude_any": [
+        "备战阶段",
+        "购买经验",
+        "商店",
+        "自动战斗",
+        "总伤害",
+        "对局结算"
+      ],
+      "action": "click",
+      "key": null,
+      "x": 0.5,
+      "y": 0.8,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "当前为挑战成功评价结算动画（SSS/职级晋升+3），点击空白处加速推进至下一步奖励结算",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 17:45:01"
+    },
+    {
+      "id": "ai_20261228_180456_10",
+      "source": "ai_learned",
+      "priority": 70,
+      "enabled": true,
+      "match_all": [
+        "请选择投资策略",
+        "舰装焕新",
+        "刷新次数0"
+      ],
+      "match_any": [],
+      "exclude_any": [
+        "备战阶段",
+        "购买经验",
+        "商店",
+        "自动战斗",
+        "总伤害",
+        "对局结算"
+      ],
+      "action": "click",
+      "key": null,
+      "x": 0.24,
+      "y": 0.454,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "处于投资策略三选一且刷新次数已为0，停止无效刷新循环，先选中【舰装焕新】（简易装备升级+简易武装箱，直接提升阿格莱雅/那刻夏战力）",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 18:04:56"
+    },
+    {
+      "id": "ai_20261228_180742_11",
+      "source": "ai_learned",
+      "priority": 70,
+      "enabled": true,
+      "match_all": [
+        "主角光环与奇遇详情",
+        "幕后茶歇",
+        "姬奇猫"
+      ],
+      "match_any": [],
+      "exclude_any": [
+        "备战阶段",
+        "购买经验",
+        "商店",
+        "自动战斗",
+        "总伤害",
+        "对局结算"
+      ],
+      "action": "click",
+      "key": null,
+      "x": 0.965,
+      "y": 0.058,
+      "x2": null,
+      "y2": null,
+      "click_text": null,
+      "reason": "当前为「主角光环与奇遇详情」教学详情弹窗，点击右上角X关闭返回主界面以打破死循环",
+      "hit_count": 0,
+      "consecutive_fails": 0,
+      "updated_at": "2026-12-28 18:07:42"
+    }
+  ]
+}

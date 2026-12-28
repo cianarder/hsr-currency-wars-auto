@@ -1,0 +1,84 @@
+# 全局运行配置 — 崩坏：星穹铁道「货币战争·入画奇航」(S2) 全自动托管
+
+window:
+  # 窗口标题匹配关键字（支持国服/国际服）
+  title_keywords:
+    - "崩坏：星穹铁道"
+    - "Honkai: Star Rail"
+  process_names:
+    - "StarRail.exe"
+  # 目标客户区分辨率（非全屏窗口化 1600x900）
+  expected_width: 1600
+  expected_height: 900
+  # 允许轻微缩放误差（如系统边框或比例一致的16:9窗口）
+  allow_16_9_scaling: true
+
+runtime:
+  # 默认启用策略队：官方攻略广场实时 Top 10（live:1..live:10 或 live:<攻略ID>）
+  default_team: "live:1"
+  # 模式:
+  #   rank_a8       - 标准博弈冲职级（优先稳血 >=70 拿 +3 晋升，冲刺 A8-20）
+  #   collection    - 图鉴与羁绊链路优先（遇“未收录”词条额外大幅加权）
+  mode: "rank_a8"
+  # 是否开启只看不点诊断模式（首次接入游戏强烈建议先开 true 观察日志和截图框）
+  dry_run: false
+  # 是否自动连打下一局（默认关闭，需要夜间/长时间挂机时在面板勾选）
+  auto_restart_loop: false
+  # 目标最大连续局数（0 表示不限）
+  max_runs: 0
+  # 遇到单局彻底卡死或异常超时的兜底阈值（秒）
+  stall_timeout_sec: 45.0
+  # 主循环采样间隔（秒，配合 GPU 加速留足动画落位时间，避免抢点）
+  loop_interval_sec: 0.55
+  # 模拟操作安全延迟区间（秒），等界面动画稳定后再点下一步
+  action_delay_min_sec: 0.20
+  action_delay_max_sec: 0.32
+  # 每次检测到关键状态变更时是否保存带标注的调试截图到 logs/debug/（长时间挂机建议关闭，排障时可在面板勾选）
+  save_debug_frames: false
+
+safety:
+  # 全局启动托管热键（面板打开后在任意窗口按 F7 直接启动）
+  start_hotkey: "F7"
+  # 全局紧急停止热键（Win32 异步检测）
+  emergency_stop_hotkey: "F8"
+  # 暂停/恢复热键
+  pause_toggle_hotkey: "F9"
+  # 当鼠标被用户主动大幅度移动时是否自动暂停（默认关闭，防止启动瞬间误触发；随时可按 F8 急停 / F9 暂停）
+  pause_on_user_mouse_move: false
+  user_mouse_move_threshold_px: 180
+
+a8_rank_rules:
+  # 标准博弈通关剩血 >=70 职级+3, >=40 职级+2, <40 职级+1；失败不掉段
+  target_hp_for_plus3: 70
+  low_hp_panic_threshold: 45
+  # 若开局第一面遇到极度克制的高危敌方词缀，是否在允许时自动重开（默认关闭，稳打为主）
+  auto_remake_on_counter_affix: false
+  dangerous_affixes:
+    - "永久创伤"
+    - "小队生命刺客"
+    - "前台熄火"
+    - "时间刺客"
+
+battle:
+  # 进入战斗后检测并开启游戏内置自动战斗（快捷键 V）
+  ensure_auto_battle: true
+  auto_battle_hotkey: "v"
+  # 战斗中轮询间隔（秒）
+  battle_poll_interval_sec: 2.0
+
+ai_fallback:
+  # 卡点 AI 视觉托底（默认关闭；在 GUI 填入 DeepSeek API Key 并勾选即可开启）
+  enabled: false
+  # OpenAI 兼容接口（DeepSeek 原生多模态推荐 deepseek-flash）
+  api_base: "https://api.deepseek.com/v1"
+  api_key: ""
+  model: "deepseek-flash"
+  # UNKNOWN 停留超过该秒数触发 AI 研判
+  stall_seconds: 8.0
+  # 两次 AI 调用最小间隔（秒）
+  cooldown_seconds: 6.0
+  # 单次卡点最多调用 AI 次数
+  max_calls_per_stall: 3
+  # 脱困验证成功后自动沉淀本地规则（config/ai_learned_rules.json），下次遇到直接 0 成本秒过
+  auto_learn_rules: true
+  timeout_sec: 18.0
